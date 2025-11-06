@@ -1,0 +1,6 @@
+frontend:
+  image:
+    repository: pavanvootla/insem_exam
+    tag: latest
+  service:
+    port: 80

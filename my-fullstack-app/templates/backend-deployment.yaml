@@ -1,0 +1,6 @@
+backend:
+  image:
+    repository: pavanvootla/insem_exam_be
+    tag: latest
+  service:
+    port: 8080
